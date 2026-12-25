@@ -1,13 +1,18 @@
 {
- "updated_at": "2026-12-25T10:44:18.102284+00:00",
- "sources_ok": 17,
+ "updated_at": "2026-12-25T10:49:09.134374+00:00",
+ "sources_ok": 16,
  "sources_total": 33,
- "new_items": 551,
+ "new_items": 174,
  "failures": [
+  {
+   "name": "DMO announcements",
+   "url": "https://www.dmo.gov.uk/",
+   "error": "ValueError: no dated links found; the page layout may have changed"
+  },
   {
    "name": "IMF news",
    "url": "https://www.imf.org/en/News/RSS?language=eng",
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS?language=eng"
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/en/News/RSS?language=eng"
   },
   {
    "name": "PML's Macro Focus",
