@@ -201,7 +201,10 @@ def main() -> int:
                 "sources_total": len(sources),
                 "new_items": new_count,
                 "failures": failures,
-                "sources": [{"name": s["name"], "category": s.get("category", "Other")} for s in sources],
+                "sources": [
+                    {"name": s["name"], "category": s.get("category", "Other"), "group": s.get("group", s["name"])}
+                    for s in sources
+                ],
             },
             ensure_ascii=False,
             indent=1,

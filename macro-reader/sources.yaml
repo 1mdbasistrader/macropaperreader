@@ -2,6 +2,7 @@
 #
 # Each source needs: name, category, url, type (rss or scrape).
 # Optional:
+#   group: name     sources with the same group share one tick box in the sidebar
 #   keywords: [list]  keep only items whose title contains one of these (case-insensitive)
 #   enabled: false    switch a source off without deleting it
 #   note: free text, ignored by the script
@@ -13,61 +14,73 @@ sources:
 
   # ---------------- Central banks ----------------
   - name: BoE publications
+    group: BoE
     category: Central banks
     type: rss
     url: https://www.bankofengland.co.uk/rss/publications
 
   - name: BoE speeches
+    group: BoE
     category: Central banks
     type: rss
     url: https://www.bankofengland.co.uk/rss/speeches
 
   - name: BoE news
+    group: BoE
     category: Central banks
     type: rss
     url: https://www.bankofengland.co.uk/rss/news
 
   - name: BoE statistics
+    group: BoE
     category: Central banks
     type: rss
     url: https://www.bankofengland.co.uk/rss/statistics
 
   - name: Fed monetary policy
+    group: Fed
     category: Central banks
     type: rss
     url: https://www.federalreserve.gov/feeds/press_monetary.xml
 
   - name: Fed speeches & testimony
+    group: Fed
     category: Central banks
     type: rss
     url: https://www.federalreserve.gov/feeds/speeches_and_testimony.xml
 
   - name: FEDS Notes
+    group: Fed
     category: Central banks
     type: rss
     url: https://www.federalreserve.gov/feeds/feds_notes.xml
 
   - name: Fed H.4.1 balance sheet
+    group: Fed
     category: Central banks
     type: rss
     url: https://www.federalreserve.gov/feeds/h41.xml
 
   - name: ECB press
+    group: ECB
     category: Central banks
     type: rss
     url: https://www.ecb.europa.eu/rss/press.html
 
   - name: ECB blog
+    group: ECB
     category: Central banks
     type: rss
     url: https://www.ecb.europa.eu/rss/blog.html
 
   - name: ECB publications
+    group: ECB
     category: Central banks
     type: rss
     url: https://www.ecb.europa.eu/rss/pub.html
 
   - name: BoJ what's new
+    group: BoJ
     category: Central banks
     type: rss
     url: https://www.boj.or.jp/en/rss/whatsnew.xml
