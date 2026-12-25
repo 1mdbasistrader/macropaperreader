@@ -33,7 +33,7 @@ MAX_ITEMS = 6000         # hard cap on stored items
 SUMMARY_CHARS = 280      # summary length shown on the page
 TIMEOUT = 25
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (MacroReader personal RSS reader; +https://github.com)",
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html;q=0.9, */*;q=0.8",
 }
 
