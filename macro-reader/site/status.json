@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T19:04:40.712682+00:00",
+ "updated_at": "2026-12-25T20:34:19.921889+00:00",
  "sources_ok": 16,
  "sources_total": 33,
  "new_items": 171,
@@ -93,135 +93,168 @@
  "sources": [
   {
    "name": "BoE publications",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "BoE"
   },
   {
    "name": "BoE speeches",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "BoE"
   },
   {
    "name": "BoE news",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "BoE"
   },
   {
    "name": "BoE statistics",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "BoE"
   },
   {
    "name": "Fed monetary policy",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "Fed"
   },
   {
    "name": "Fed speeches & testimony",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "Fed"
   },
   {
    "name": "FEDS Notes",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "Fed"
   },
   {
    "name": "Fed H.4.1 balance sheet",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "Fed"
   },
   {
    "name": "ECB press",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "ECB"
   },
   {
    "name": "ECB blog",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "ECB"
   },
   {
    "name": "ECB publications",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "ECB"
   },
   {
    "name": "BoJ what's new",
-   "category": "Central banks"
+   "category": "Central banks",
+   "group": "BoJ"
   },
   {
    "name": "ONS releases",
-   "category": "Statistics"
+   "category": "Statistics",
+   "group": "ONS releases"
   },
   {
    "name": "DMO announcements",
-   "category": "Statistics"
+   "category": "Statistics",
+   "group": "DMO announcements"
   },
   {
    "name": "BIS research",
-   "category": "Institutions"
+   "category": "Institutions",
+   "group": "BIS research"
   },
   {
    "name": "BIS media releases",
-   "category": "Institutions"
+   "category": "Institutions",
+   "group": "BIS media releases"
   },
   {
    "name": "Central bankers' speeches (BIS)",
-   "category": "Institutions"
+   "category": "Institutions",
+   "group": "Central bankers' speeches (BIS)"
   },
   {
    "name": "IMF news",
-   "category": "Institutions"
+   "category": "Institutions",
+   "group": "IMF news"
   },
   {
    "name": "PML's Macro Focus",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "PML's Macro Focus"
   },
   {
    "name": "Central Banks' Watcher (Benigno)",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "Central Banks' Watcher (Benigno)"
   },
   {
    "name": "Shadow Price Macro (Brooks)",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "Shadow Price Macro (Brooks)"
   },
   {
    "name": "The Two Cents (Lustig)",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "The Two Cents (Lustig)"
   },
   {
    "name": "Chartbook (Tooze)",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "Chartbook (Tooze)"
   },
   {
    "name": "Capital Flows (Clark)",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "Capital Flows (Clark)"
   },
   {
    "name": "BoE Insights",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "BoE Insights"
   },
   {
    "name": "Takuji Okubo",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "Takuji Okubo"
   },
   {
    "name": "Central Bank Central (Hays)",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "Central Bank Central (Hays)"
   },
   {
    "name": "Credit From Macro to Micro",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "Credit From Macro to Micro"
   },
   {
    "name": "JB Macro",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "JB Macro"
   },
   {
    "name": "EM FX Macro (Elgie)",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "EM FX Macro (Elgie)"
   },
   {
    "name": "ZeGoodTrader",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "ZeGoodTrader"
   },
   {
    "name": "Lighthouse Macro",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "Lighthouse Macro"
   },
   {
    "name": "Doomberg",
-   "category": "Substacks"
+   "category": "Substacks",
+   "group": "Doomberg"
   }
  ]
 }
