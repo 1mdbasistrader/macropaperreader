@@ -1,0 +1,187 @@
+# Macro Reader sources
+#
+# Each source needs: name, category, url, type (rss or scrape).
+# Optional:
+#   keywords: [list]  keep only items whose title contains one of these (case-insensitive)
+#   enabled: false    switch a source off without deleting it
+#   note: free text, ignored by the script
+#
+# Categories become the tabs on the page. Add or rename freely.
+# If a source fails, the page shows it in a banner, so you can fix or disable it.
+
+sources:
+
+  # ---------------- Central banks ----------------
+  - name: BoE publications
+    category: Central banks
+    type: rss
+    url: https://www.bankofengland.co.uk/rss/publications
+
+  - name: BoE speeches
+    category: Central banks
+    type: rss
+    url: https://www.bankofengland.co.uk/rss/speeches
+
+  - name: BoE news
+    category: Central banks
+    type: rss
+    url: https://www.bankofengland.co.uk/rss/news
+
+  - name: BoE statistics
+    category: Central banks
+    type: rss
+    url: https://www.bankofengland.co.uk/rss/statistics
+
+  - name: Fed monetary policy
+    category: Central banks
+    type: rss
+    url: https://www.federalreserve.gov/feeds/press_monetary.xml
+
+  - name: Fed speeches & testimony
+    category: Central banks
+    type: rss
+    url: https://www.federalreserve.gov/feeds/speeches_and_testimony.xml
+
+  - name: FEDS Notes
+    category: Central banks
+    type: rss
+    url: https://www.federalreserve.gov/feeds/feds_notes.xml
+
+  - name: Fed H.4.1 balance sheet
+    category: Central banks
+    type: rss
+    url: https://www.federalreserve.gov/feeds/h41.xml
+
+  - name: ECB press
+    category: Central banks
+    type: rss
+    url: https://www.ecb.europa.eu/rss/press.html
+
+  - name: ECB blog
+    category: Central banks
+    type: rss
+    url: https://www.ecb.europa.eu/rss/blog.html
+
+  - name: ECB publications
+    category: Central banks
+    type: rss
+    url: https://www.ecb.europa.eu/rss/pub.html
+
+  - name: BoJ what's new
+    category: Central banks
+    type: rss
+    url: https://www.boj.or.jp/en/rss/whatsnew.xml
+    note: URL not verified yet. If it shows as failing, find the feed on boj.or.jp/en/rss and update.
+
+  # ---------------- Statistics & debt offices ----------------
+  - name: ONS releases
+    category: Statistics
+    type: rss
+    url: https://www.gov.uk/search/research-and-statistics.atom?content_store_document_type=statistics_published&organisations%5B%5D=office-for-national-statistics
+    keywords: [consumer price, inflation, labour market, gdp, retail sales, public sector finances, producer price, trade, earnings, wages, employment]
+
+  - name: DMO announcements
+    category: Statistics
+    type: scrape
+    url: https://www.dmo.gov.uk/
+    note: No RSS. The script picks up links whose text ends in a date like (10/12/2026).
+
+  # ---------------- Institutions ----------------
+  - name: BIS research
+    category: Institutions
+    type: rss
+    url: https://www.bis.org/doclist/bis_fsi_publs.rss
+
+  - name: BIS media releases
+    category: Institutions
+    type: rss
+    url: https://www.bis.org/doclist/all_pressrels.rss
+
+  - name: Central bankers' speeches (BIS)
+    category: Institutions
+    type: rss
+    url: https://www.bis.org/doclist/cbspeeches.rss
+    note: Collects every central bank's speeches. Busy feed; disable if noisy.
+
+  - name: IMF news
+    category: Institutions
+    type: rss
+    url: https://www.imf.org/en/News/RSS?language=eng
+    note: URL not verified yet. If it fails, find the feed on imf.org and update.
+
+  # ---------------- Substacks ----------------
+  # Every Substack has a feed at https://<name>.substack.com/feed
+  - name: PML's Macro Focus
+    category: Substacks
+    type: rss
+    url: https://mortimerleepaul.substack.com/feed
+
+  - name: Central Banks' Watcher (Benigno)
+    category: Substacks
+    type: rss
+    url: https://gianlucabenigno.substack.com/feed
+
+  - name: Shadow Price Macro (Brooks)
+    category: Substacks
+    type: rss
+    url: https://robinjbrooks.substack.com/feed
+
+  - name: The Two Cents (Lustig)
+    category: Substacks
+    type: rss
+    url: https://thetwocents.substack.com/feed
+
+  - name: Chartbook (Tooze)
+    category: Substacks
+    type: rss
+    url: https://adamtooze.substack.com/feed
+
+  - name: Capital Flows (Clark)
+    category: Substacks
+    type: rss
+    url: https://russellgclark.substack.com/feed
+
+  - name: BoE Insights
+    category: Substacks
+    type: rss
+    url: https://bankofenglandinsights.substack.com/feed
+
+  - name: Takuji Okubo
+    category: Substacks
+    type: rss
+    url: https://takujiokubo.substack.com/feed
+
+  - name: Central Bank Central (Hays)
+    category: Substacks
+    type: rss
+    url: https://kathleenhays.substack.com/feed
+
+  - name: Credit From Macro to Micro
+    category: Substacks
+    type: rss
+    url: https://creditfrommacrotomicro.substack.com/feed
+
+  - name: JB Macro
+    category: Substacks
+    type: rss
+    url: https://jbmacro.substack.com/feed
+
+  - name: EM FX Macro (Elgie)
+    category: Substacks
+    type: rss
+    url: https://emfxmacro.substack.com/feed
+
+  - name: ZeGoodTrader
+    category: Substacks
+    type: rss
+    url: https://zegoodtrader.substack.com/feed
+
+  - name: Lighthouse Macro
+    category: Substacks
+    type: rss
+    url: https://lighthousemacro.substack.com/feed
+
+  - name: Doomberg
+    category: Substacks
+    type: rss
+    url: https://doomberg.substack.com/feed
