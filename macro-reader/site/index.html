@@ -46,8 +46,10 @@
   label.chk input { accent-color: var(--accent); margin: 0; }
   label.chk .c { margin-left: auto; font-size: 11.5px; color: var(--faint); }
   .cat { margin-top: 6px; }
-  .cat > button { display: flex; width: 100%; align-items: center; gap: 6px; padding: 3px 0; color: var(--text); font-weight: 550; }
-  .cat > button .arrow { width: 10px; color: var(--faint); font-size: 10px; }
+  .cathead { display: flex; align-items: center; gap: 6px; padding: 3px 0; }
+  .cathead input { accent-color: var(--accent); margin: 0; cursor: pointer; }
+  .catbtn { display: flex; flex: 1; align-items: center; gap: 6px; color: var(--text); font-weight: 550; text-align: left; }
+  .catbtn .arrow { width: 10px; color: var(--faint); font-size: 10px; }
   .cat .srcs { padding-left: 16px; }
   .cat.closed .srcs { display: none; }
   .small { font-size: 12px; color: var(--faint); margin-top: 10px; }
@@ -178,7 +180,7 @@
     const terms = q ? q.split(/\s+/) : [];
     return items.filter(i => {
       if (tab !== "All" && i.category !== tab) return false;
-      if (hidden.has(i.source)) return false;
+      if (hidden.has(groupOf(i))) return false;
       if ($("fUnread").checked && read.has(i.id)) return false;
       if ($("fStar").checked && !starred.has(i.id)) return false;
       if ($("fNew").checked && !isNew(i)) return false;
@@ -200,7 +202,7 @@
 
   function renderTabs() {
     const counts = {};
-    items.forEach(i => { if (!hidden.has(i.source) && !read.has(i.id)) counts[i.category] = (counts[i.category] || 0) + 1; });
+    items.forEach(i => { if (!hidden.has(groupOf(i)) && !read.has(i.id)) counts[i.category] = (counts[i.category] || 0) + 1; });
     const total = Object.values(counts).reduce((a, b) => a + b, 0);
     const cats = categories();
     if (tab !== "All" && !cats.includes(tab)) tab = "All";
@@ -210,21 +212,30 @@
     }).join("");
   }
 
+  // a source's "group" (e.g. BoE) comes from status.json; sources without one stand alone
+  let srcGroup = {};
+  const groupOf = i => srcGroup[i.source] || i.source;
+
   function renderSources() {
-    const bySrc = {};
-    items.forEach(i => { if (!read.has(i.id)) bySrc[i.source] = (bySrc[i.source] || 0) + 1; });
+    const byGroup = {};
+    items.forEach(i => { if (!read.has(i.id)) { const g = groupOf(i); byGroup[g] = (byGroup[g] || 0) + 1; } });
     const srcs = (status.sources && status.sources.length)
       ? status.sources
       : [...new Map(items.map(i => [i.source, { name: i.source, category: i.category }])).values()];
     const cats = categories();
     $("sources").innerHTML = cats.map(c => {
-      const list = srcs.filter(s => s.category === c);
-      if (!list.length) return "";
+      const groups = [];
+      srcs.filter(s => s.category === c).forEach(s => { const g = s.group || s.name; if (!groups.includes(g)) groups.push(g); });
+      if (!groups.length) return "";
       return `<div class="cat ${closedCats.has(c) ? "closed" : ""}" data-cat="${esc(c)}">
-        <button class="catbtn"><span class="arrow">${closedCats.has(c) ? "▸" : "▾"}</span>${esc(c)}</button>
-        <div class="srcs">${list.map(s => `<label class="chk"><input type="checkbox" data-src="${esc(s.name)}" ${hidden.has(s.name) ? "" : "checked"}> ${esc(s.name)}<span class="c">${bySrc[s.name] || ""}</span></label>`).join("")}</div>
+        <div class="cathead">
+          <input type="checkbox" class="catchk" data-cat="${esc(c)}" title="Select or deselect all in ${esc(c)}" aria-label="Show all ${esc(c)}" ${groups.every(g => !hidden.has(g)) ? "checked" : ""} data-mixed="${groups.some(g => hidden.has(g)) && groups.some(g => !hidden.has(g)) ? 1 : 0}">
+          <button class="catbtn"><span class="arrow">${closedCats.has(c) ? "▸" : "▾"}</span>${esc(c)}</button>
+        </div>
+        <div class="srcs">${groups.map(g => `<label class="chk"><input type="checkbox" data-src="${esc(g)}" ${hidden.has(g) ? "" : "checked"}> ${esc(g)}<span class="c">${byGroup[g] || ""}</span></label>`).join("")}</div>
       </div>`;
     }).join("");
+    document.querySelectorAll(".catchk").forEach(el => { el.indeterminate = el.dataset.mixed === "1"; });
   }
 
   function renderList() {
@@ -259,14 +270,25 @@
     const b = e.target.closest(".tab"); if (!b) return;
     tab = b.dataset.tab; store.set("tab", tab); shown = PAGE; renderTabs(); renderList();
   });
+  function groupsIn(cat) {
+    const out = [];
+    (status.sources || []).filter(x => x.category === cat).forEach(x => { const g = x.group || x.name; if (!out.includes(g)) out.push(g); });
+    if (!out.length) items.filter(i => i.category === cat).forEach(i => { const g = groupOf(i); if (!out.includes(g)) out.push(g); });
+    return out;
+  }
   $("sources").addEventListener("change", e => {
+    if (e.target.classList.contains("catchk")) {
+      const gs = groupsIn(e.target.dataset.cat);
+      gs.forEach(g => e.target.checked ? hidden.delete(g) : hidden.add(g));
+      store.set("hidden", [...hidden]); shown = PAGE; renderAll(); return;
+    }
     const s = e.target.dataset.src; if (!s) return;
     e.target.checked ? hidden.delete(s) : hidden.add(s);
-    store.set("hidden", [...hidden]); renderTabs(); renderList();
+    store.set("hidden", [...hidden]); renderAll();
   });
   $("sources").addEventListener("click", e => {
     const b = e.target.closest(".catbtn"); if (!b) return;
-    const c = b.parentElement.dataset.cat;
+    const c = b.closest(".cat").dataset.cat;
     closedCats.has(c) ? closedCats.delete(c) : closedCats.add(c);
     store.set("closedCats", [...closedCats]); renderSources();
   });
@@ -313,6 +335,7 @@
   ]).then(([it, st]) => {
     items = Array.isArray(it) ? it : [];
     status = st || {};
+    srcGroup = Object.fromEntries((status.sources || []).map(x => [x.name, x.group || x.name]));
     if (status.updated_at) {
       $("updated").textContent = "Updated " + fmtFull.format(new Date(status.updated_at));
     } else {
