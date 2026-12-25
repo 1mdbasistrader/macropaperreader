@@ -1,0 +1,222 @@
+{
+ "updated_at": "2026-12-25T10:44:18.102284+00:00",
+ "sources_ok": 17,
+ "sources_total": 33,
+ "new_items": 551,
+ "failures": [
+  {
+   "name": "IMF news",
+   "url": "https://www.imf.org/en/News/RSS?language=eng",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.imf.org/en/News/RSS?language=eng"
+  },
+  {
+   "name": "PML's Macro Focus",
+   "url": "https://mortimerleepaul.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://mortimerleepaul.substack.com/feed"
+  },
+  {
+   "name": "Central Banks' Watcher (Benigno)",
+   "url": "https://gianlucabenigno.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://gianlucabenigno.substack.com/feed"
+  },
+  {
+   "name": "Shadow Price Macro (Brooks)",
+   "url": "https://robinjbrooks.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://robinjbrooks.substack.com/feed"
+  },
+  {
+   "name": "The Two Cents (Lustig)",
+   "url": "https://thetwocents.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://thetwocents.substack.com/feed"
+  },
+  {
+   "name": "Chartbook (Tooze)",
+   "url": "https://adamtooze.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://adamtooze.substack.com/feed"
+  },
+  {
+   "name": "Capital Flows (Clark)",
+   "url": "https://russellgclark.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://russellgclark.substack.com/feed"
+  },
+  {
+   "name": "BoE Insights",
+   "url": "https://bankofenglandinsights.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://bankofenglandinsights.substack.com/feed"
+  },
+  {
+   "name": "Takuji Okubo",
+   "url": "https://takujiokubo.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://takujiokubo.substack.com/feed"
+  },
+  {
+   "name": "Central Bank Central (Hays)",
+   "url": "https://kathleenhays.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://kathleenhays.substack.com/feed"
+  },
+  {
+   "name": "Credit From Macro to Micro",
+   "url": "https://creditfrommacrotomicro.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://creditfrommacrotomicro.substack.com/feed"
+  },
+  {
+   "name": "JB Macro",
+   "url": "https://jbmacro.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://jbmacro.substack.com/feed"
+  },
+  {
+   "name": "EM FX Macro (Elgie)",
+   "url": "https://emfxmacro.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://emfxmacro.substack.com/feed"
+  },
+  {
+   "name": "ZeGoodTrader",
+   "url": "https://zegoodtrader.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://zegoodtrader.substack.com/feed"
+  },
+  {
+   "name": "Lighthouse Macro",
+   "url": "https://lighthousemacro.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://lighthousemacro.substack.com/feed"
+  },
+  {
+   "name": "Doomberg",
+   "url": "https://doomberg.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://doomberg.substack.com/feed"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BoE publications",
+   "category": "Central banks"
+  },
+  {
+   "name": "BoE speeches",
+   "category": "Central banks"
+  },
+  {
+   "name": "BoE news",
+   "category": "Central banks"
+  },
+  {
+   "name": "BoE statistics",
+   "category": "Central banks"
+  },
+  {
+   "name": "Fed monetary policy",
+   "category": "Central banks"
+  },
+  {
+   "name": "Fed speeches & testimony",
+   "category": "Central banks"
+  },
+  {
+   "name": "FEDS Notes",
+   "category": "Central banks"
+  },
+  {
+   "name": "Fed H.4.1 balance sheet",
+   "category": "Central banks"
+  },
+  {
+   "name": "ECB press",
+   "category": "Central banks"
+  },
+  {
+   "name": "ECB blog",
+   "category": "Central banks"
+  },
+  {
+   "name": "ECB publications",
+   "category": "Central banks"
+  },
+  {
+   "name": "BoJ what's new",
+   "category": "Central banks"
+  },
+  {
+   "name": "ONS releases",
+   "category": "Statistics"
+  },
+  {
+   "name": "DMO announcements",
+   "category": "Statistics"
+  },
+  {
+   "name": "BIS research",
+   "category": "Institutions"
+  },
+  {
+   "name": "BIS media releases",
+   "category": "Institutions"
+  },
+  {
+   "name": "Central bankers' speeches (BIS)",
+   "category": "Institutions"
+  },
+  {
+   "name": "IMF news",
+   "category": "Institutions"
+  },
+  {
+   "name": "PML's Macro Focus",
+   "category": "Substacks"
+  },
+  {
+   "name": "Central Banks' Watcher (Benigno)",
+   "category": "Substacks"
+  },
+  {
+   "name": "Shadow Price Macro (Brooks)",
+   "category": "Substacks"
+  },
+  {
+   "name": "The Two Cents (Lustig)",
+   "category": "Substacks"
+  },
+  {
+   "name": "Chartbook (Tooze)",
+   "category": "Substacks"
+  },
+  {
+   "name": "Capital Flows (Clark)",
+   "category": "Substacks"
+  },
+  {
+   "name": "BoE Insights",
+   "category": "Substacks"
+  },
+  {
+   "name": "Takuji Okubo",
+   "category": "Substacks"
+  },
+  {
+   "name": "Central Bank Central (Hays)",
+   "category": "Substacks"
+  },
+  {
+   "name": "Credit From Macro to Micro",
+   "category": "Substacks"
+  },
+  {
+   "name": "JB Macro",
+   "category": "Substacks"
+  },
+  {
+   "name": "EM FX Macro (Elgie)",
+   "category": "Substacks"
+  },
+  {
+   "name": "ZeGoodTrader",
+   "category": "Substacks"
+  },
+  {
+   "name": "Lighthouse Macro",
+   "category": "Substacks"
+  },
+  {
+   "name": "Doomberg",
+   "category": "Substacks"
+  }
+ ]
+}
