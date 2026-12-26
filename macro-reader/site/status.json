@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26T01:25:25.702101+00:00",
- "sources_ok": 31,
+ "updated_at": "2026-12-26T04:03:33.931269+00:00",
+ "sources_ok": 16,
  "sources_total": 33,
- "new_items": 215,
+ "new_items": 171,
  "failures": [
   {
    "name": "DMO announcements",
@@ -13,6 +13,81 @@
    "name": "IMF news",
    "url": "https://www.imf.org/en/News/RSS?language=eng",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.imf.org/en/News/RSS?language=eng"
+  },
+  {
+   "name": "PML's Macro Focus",
+   "url": "https://mortimerleepaul.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://mortimerleepaul.substack.com/feed"
+  },
+  {
+   "name": "Central Banks' Watcher (Benigno)",
+   "url": "https://gianlucabenigno.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://gianlucabenigno.substack.com/feed"
+  },
+  {
+   "name": "Shadow Price Macro (Brooks)",
+   "url": "https://robinjbrooks.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://robinjbrooks.substack.com/feed"
+  },
+  {
+   "name": "The Two Cents (Lustig)",
+   "url": "https://thetwocents.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://thetwocents.substack.com/feed"
+  },
+  {
+   "name": "Chartbook (Tooze)",
+   "url": "https://adamtooze.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://adamtooze.substack.com/feed"
+  },
+  {
+   "name": "Capital Flows (Clark)",
+   "url": "https://russellgclark.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://russellgclark.substack.com/feed"
+  },
+  {
+   "name": "BoE Insights",
+   "url": "https://bankofenglandinsights.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://bankofenglandinsights.substack.com/feed"
+  },
+  {
+   "name": "Takuji Okubo",
+   "url": "https://takujiokubo.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://takujiokubo.substack.com/feed"
+  },
+  {
+   "name": "Central Bank Central (Hays)",
+   "url": "https://kathleenhays.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://kathleenhays.substack.com/feed"
+  },
+  {
+   "name": "Credit From Macro to Micro",
+   "url": "https://creditfrommacrotomicro.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://creditfrommacrotomicro.substack.com/feed"
+  },
+  {
+   "name": "JB Macro",
+   "url": "https://jbmacro.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://jbmacro.substack.com/feed"
+  },
+  {
+   "name": "EM FX Macro (Elgie)",
+   "url": "https://emfxmacro.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://emfxmacro.substack.com/feed"
+  },
+  {
+   "name": "ZeGoodTrader",
+   "url": "https://zegoodtrader.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://zegoodtrader.substack.com/feed"
+  },
+  {
+   "name": "Lighthouse Macro",
+   "url": "https://lighthousemacro.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://lighthousemacro.substack.com/feed"
+  },
+  {
+   "name": "Doomberg",
+   "url": "https://doomberg.substack.com/feed",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://doomberg.substack.com/feed"
   }
  ],
  "sources": [
