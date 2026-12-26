@@ -198,3 +198,42 @@ sources:
     category: Substacks
     type: rss
     url: https://doomberg.substack.com/feed
+
+  # ---------------- Videos ----------------
+  # YouTube feeds: channel_id=UC..., playlist_id=PL..., or legacy user=<name>
+  - name: Odd Lots
+    category: Videos
+    type: rss
+    url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLe4PRejZgr0OJbRzA6nWybYiThLJd_ouz
+
+  - name: The Diary Of A CEO
+    category: Videos
+    type: rss
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw
+
+  - name: Council on Foreign Relations
+    category: Videos
+    type: rss
+    url: https://www.youtube.com/feeds/videos.xml?user=cfr
+    note: Uses the legacy username feed; channel ID not confirmed. If it fails, swap in channel_id=UC...
+
+  - name: Dwarkesh Patel
+    category: Videos
+    type: rss
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXl4i9dYBrFOabk0xGmbkRA
+
+  - name: The Rest Is Politics
+    category: Videos
+    type: rss
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsufaClk5if2RGqABb-09Uw
+
+  - name: Capital Flows
+    category: Videos
+    type: rss
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCha3NmOiGa5aWIINXpv8lPg
+    note: Streams most weekdays, so expect a daily livestream entry.
+
+  - name: Big Think
+    category: Videos
+    type: rss
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCvQECJukTDE2i6aCoMnS-Vg
