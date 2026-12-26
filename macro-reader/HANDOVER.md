@@ -2,7 +2,7 @@
 
 Read this first if you are picking up this project in a new chat or session.
 It records how the project is built, what has changed, what is broken, and what is planned.
-Last updated: 25 December 2026.
+Last updated: 26 December 2026.
 
 ---
 
@@ -78,6 +78,9 @@ optional `group`, `keywords`, `enabled`, `note`.
 | Statistics | ONS releases (gov.uk Atom feed, filtered by keywords to CPI, labour, GDP, retail, public finances, PPI, trade, wages), DMO announcements (scraper) |
 | Institutions | BIS research, BIS media releases, BIS central bankers' speeches, IMF news |
 | Substacks | 15 newsletters via `https://<name>.substack.com/feed` |
+| Videos | YouTube: Odd Lots (playlist), The Diary Of A CEO, Council on Foreign Relations, Dwarkesh Patel, The Rest Is Politics, Capital Flows, Big Think |
+
+YouTube feed formats: `https://www.youtube.com/feeds/videos.xml?channel_id=UC...` (channel), `?playlist_id=PL...` (playlist), or `?user=<name>` (legacy username). Feeds list roughly the latest 15 uploads; older ones stay in `items.json` once collected.
 
 Groups: the BoE, Fed, ECB and BoJ feeds carry `group: BoE` / `Fed` / `ECB` / `BoJ`, so the sidebar shows
 one tick box per bank. Everything else has no group and shows as its own tick box.
@@ -93,6 +96,8 @@ one tick box per bank. Everything else has no group and shows as its own tick bo
 | 25 Dec 2026 | `fetch.py`: User-Agent changed from a bot string to a normal Chrome string, to get past Substack's bot check. Substack items now come through on some runs. |
 | 25 Dec 2026 | Grouping: added `group` field. `fetch.py` writes each source's group into `status.json`; `index.html` sidebar shows one tick box per group (BoE, Fed, ECB, BoJ). Rows still name the exact feed. |
 | 25 Dec 2026 | Sidebar: added a select-all tick box next to each category name (shows a dash when only some sources are on). |
+| 25 Dec 2026 | Added this HANDOVER.md. |
+| 26 Dec 2026 | Added a **Videos** category with 7 YouTube feeds (Odd Lots playlist plus 6 channels). `sources.yaml` only; no code changes needed, since tabs come from categories. Checked that feedparser reads YouTube's Atom format (title, link, date, description). |
 
 ## 6. Known issues
 
@@ -102,6 +107,9 @@ one tick box per bank. Everything else has no group and shows as its own tick bo
 | **IMF news returns 404** | Feed URL is wrong. Find the correct one on imf.org or set `enabled: false`. |
 | **DMO scraper failed on one run** | May be intermittent or a layout change. Check the banner over the next few runs; if persistent, inspect dmo.gov.uk and update `fetch_dmo()`. |
 | **Stray `macro-reader/index.html`** | Unused. Delete when convenient (open file → … → Delete file → commit twice). |
+| **CFR video feed unconfirmed** | Uses `?user=cfr` because the channel ID couldn't be found. If it fails, get the ID (channel page → Share channel → Copy channel ID) and switch to `channel_id=`. |
+| **YouTube feeds may be blocked like Substack** | Not yet tested from GitHub (couldn't be fetched from the assistant's tools). Watch the banner after the first run. |
+| **Noisy video channels** | Capital Flows streams most weekdays; Diary of a CEO and CFR post often, including Shorts and clips. Use `keywords:` or untick in the sidebar if they swamp the tab. |
 | **Read/starred don't sync** | By design for now (localStorage). Syncing needs a small backend; deprioritised. |
 | **Scheduled runs pause after 60 days of no activity** | Unlikely to bite because the bot commits every run, but a manual run or any commit resets it. |
 
@@ -113,7 +121,7 @@ In the order agreed:
 2. **AI layer** (needs a Claude API key stored as a GitHub Actions secret, never in the page):
    - 2-line summary, theme tags and a relevance score per new item
    - a "Top 5 today" strip and a "My coverage" tab (UK rates, SSAs, swaps)
-3. **YouTube with key takeaways:** add channels via `https://www.youtube.com/feeds/videos.xml?channel_id=...`, pull transcripts, show 3-5 AI takeaways per video. Risk: YouTube may block transcript requests from GitHub, in which case run that step locally or add a "summarise this URL" box. Show short takeaways only, never full transcripts (the page is public).
+3. **YouTube key takeaways:** channels are now in (see Videos). Next: pull transcripts, show 3-5 AI takeaways per video. Risk: YouTube may block transcript requests from GitHub, in which case run that step locally or add a "summarise this URL" box. Show short takeaways only, never full transcripts (the page is public).
 4. **Central bank speech tracker:** score BoE/ECB/Fed speeches hawkish/dovish with a key quote; chart per MPC member on a second page (`site/speeches.html`).
 5. **Morning email digest** (weekdays ~06:30): top items, video takeaways, the day's events.
 6. **Calendar tab:** BoE/ECB/Fed meetings, ONS releases, DMO auctions.
