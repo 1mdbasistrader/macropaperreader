@@ -2,7 +2,7 @@
 
 Read this first if you are picking up this project in a new chat or session.
 It records how the project is built, what has changed, what is broken, and what is planned.
-Last updated: 26 December 2026.
+Last updated: 29 December 2026.
 
 ---
 
@@ -78,7 +78,7 @@ optional `group`, `keywords`, `enabled`, `note`.
 | Statistics | ONS releases (gov.uk Atom feed, filtered by keywords to CPI, labour, GDP, retail, public finances, PPI, trade, wages), DMO announcements (scraper) |
 | Institutions | BIS research, BIS media releases, BIS central bankers' speeches, IMF news |
 | Substacks | 15 newsletters via `https://<name>.substack.com/feed` |
-| Videos | YouTube: Odd Lots (playlist), The Diary Of A CEO, Council on Foreign Relations, Dwarkesh Patel, The Rest Is Politics, Capital Flows, Big Think |
+| Videos | YouTube: Odd Lots (playlist), The Diary Of A CEO, Council on Foreign Relations, Dwarkesh Patel, The Rest Is Politics, Capital Flows, Big Think, In Good Company (NBIM, playlist), Invest Like the Best, The Real Eisman Playbook |
 
 YouTube feed formats: `https://www.youtube.com/feeds/videos.xml?channel_id=UC...` (channel), `?playlist_id=PL...` (playlist), or `?user=<name>` (legacy username). Feeds list roughly the latest 15 uploads; older ones stay in `items.json` once collected.
 
@@ -98,6 +98,7 @@ one tick box per bank. Everything else has no group and shows as its own tick bo
 | 25 Dec 2026 | Sidebar: added a select-all tick box next to each category name (shows a dash when only some sources are on). |
 | 25 Dec 2026 | Added this HANDOVER.md. |
 | 26 Dec 2026 | Added a **Videos** category with 7 YouTube feeds (Odd Lots playlist plus 6 channels). `sources.yaml` only; no code changes needed, since tabs come from categories. Checked that feedparser reads YouTube's Atom format (title, link, date, description). |
+| 29 Dec 2026 | Added 3 Videos feeds: In Good Company (NBIM playlist), Invest Like the Best (@ILTB_Podcast), The Real Eisman Playbook (@RealEismanPlaybook). Channel IDs taken from Social Blade, not checked on YouTube. `sources.yaml` only. |
 
 ## 6. Known issues
 
