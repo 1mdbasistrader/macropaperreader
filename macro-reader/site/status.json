@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-29T16:05:37.708884+00:00",
- "sources_ok": 23,
- "sources_total": 40,
- "new_items": 173,
+ "updated_at": "2026-12-29T19:14:02.371113+00:00",
+ "sources_ok": 26,
+ "sources_total": 43,
+ "new_items": 219,
  "failures": [
   {
    "name": "DMO announcements",
@@ -290,6 +290,21 @@
    "name": "Big Think",
    "category": "Videos",
    "group": "Big Think"
+  },
+  {
+   "name": "In Good Company (NBIM)",
+   "category": "Videos",
+   "group": "In Good Company (NBIM)"
+  },
+  {
+   "name": "Invest Like the Best",
+   "category": "Videos",
+   "group": "Invest Like the Best"
+  },
+  {
+   "name": "The Real Eisman Playbook",
+   "category": "Videos",
+   "group": "The Real Eisman Playbook"
   }
  ]
 }
