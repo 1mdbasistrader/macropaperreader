@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-29T05:11:49.228539+00:00",
- "sources_ok": 22,
+ "updated_at": "2026-12-29T07:41:32.813465+00:00",
+ "sources_ok": 21,
  "sources_total": 40,
- "new_items": 174,
+ "new_items": 173,
  "failures": [
   {
    "name": "DMO announcements",
@@ -88,6 +88,11 @@
    "name": "Doomberg",
    "url": "https://doomberg.substack.com/feed",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://doomberg.substack.com/feed"
+  },
+  {
+   "name": "Odd Lots",
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLe4PRejZgr0OJbRzA6nWybYiThLJd_ouz",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLe4PRejZgr0OJbRzA6nWybYiThLJd_ouz"
   },
   {
    "name": "Council on Foreign Relations",
