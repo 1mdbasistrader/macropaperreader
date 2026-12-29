@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-29T19:14:02.371113+00:00",
+ "updated_at": "2026-12-29T19:16:19.108623+00:00",
  "sources_ok": 26,
  "sources_total": 43,
- "new_items": 219,
+ "new_items": 172,
  "failures": [
   {
    "name": "DMO announcements",
