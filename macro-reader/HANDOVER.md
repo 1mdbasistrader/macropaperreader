@@ -45,7 +45,7 @@ The workflow has to sit at the root, so it points into that folder.
 
 ```
 macropaperreader/
-├── .github/workflows/update.yml   ← the live workflow (root level, uses working-directory: macro-reader)
+├── .github/workflows/main.yml     ← the live workflow (root level, uses working-directory: macro-reader)
 └── macro-reader/
     ├── HANDOVER.md                ← this file
     ├── README.md                  ← setup and everyday-use guide
@@ -61,7 +61,7 @@ macropaperreader/
 
 There may also be an unused `macro-reader/.github/` folder from the original upload. GitHub ignores it.
 
-The live workflow (root `.github/workflows/update.yml`):
+The live workflow (root `.github/workflows/main.yml`):
 - triggers: cron `17 */3 * * *`, manual **Run workflow**, and pushes to `macro-reader/sources.yaml`, `macro-reader/fetch.py`, `macro-reader/site/index.html`
 - `defaults.run.working-directory: macro-reader`
 - uploads `macro-reader/site` as the Pages artifact
@@ -99,6 +99,7 @@ one tick box per bank. Everything else has no group and shows as its own tick bo
 | 25 Dec 2026 | Added this HANDOVER.md. |
 | 26 Dec 2026 | Added a **Videos** category with 7 YouTube feeds (Odd Lots playlist plus 6 channels). `sources.yaml` only; no code changes needed, since tabs come from categories. Checked that feedparser reads YouTube's Atom format (title, link, date, description). |
 | 29 Dec 2026 | Added 3 Videos feeds: In Good Company (NBIM playlist), Invest Like the Best (@ILTB_Podcast), The Real Eisman Playbook (@RealEismanPlaybook). Channel IDs taken from Social Blade, not checked on YouTube. `sources.yaml` only. |
+| 29 Dec 2026 | A re-run of an old scheduled run failed at "Save collected items" (`! [rejected] main -> main (fetch first)`): it pushed from an out-of-date commit after new files had been uploaded. Fix: `git pull --rebase origin main` before `git push` in the root workflow, which is `.github/workflows/main.yml` (earlier notes called it update.yml). Use **Run workflow**, not **Re-run**, for a fresh run. |
 
 ## 6. Known issues
 
