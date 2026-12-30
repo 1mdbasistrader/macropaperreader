@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-30T07:32:08.007720+00:00",
- "sources_ok": 16,
+ "updated_at": "2026-12-30T10:04:56.309656+00:00",
+ "sources_ok": 26,
  "sources_total": 43,
- "new_items": 171,
+ "new_items": 173,
  "failures": [
   {
    "name": "DMO announcements",
@@ -88,56 +88,6 @@
    "name": "Doomberg",
    "url": "https://doomberg.substack.com/feed",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://doomberg.substack.com/feed"
-  },
-  {
-   "name": "Odd Lots",
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLe4PRejZgr0OJbRzA6nWybYiThLJd_ouz",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLe4PRejZgr0OJbRzA6nWybYiThLJd_ouz"
-  },
-  {
-   "name": "The Diary Of A CEO",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
-  },
-  {
-   "name": "Council on Foreign Relations",
-   "url": "https://www.youtube.com/feeds/videos.xml?user=cfr",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?user=cfr"
-  },
-  {
-   "name": "Dwarkesh Patel",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXl4i9dYBrFOabk0xGmbkRA",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXl4i9dYBrFOabk0xGmbkRA"
-  },
-  {
-   "name": "The Rest Is Politics",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsufaClk5if2RGqABb-09Uw",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsufaClk5if2RGqABb-09Uw"
-  },
-  {
-   "name": "Capital Flows",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCha3NmOiGa5aWIINXpv8lPg",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCha3NmOiGa5aWIINXpv8lPg"
-  },
-  {
-   "name": "Big Think",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvQECJukTDE2i6aCoMnS-Vg",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCvQECJukTDE2i6aCoMnS-Vg"
-  },
-  {
-   "name": "In Good Company (NBIM)",
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLzYp5zh-CrBUX_4WnPCO1jj5v6jMuQjKe",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLzYp5zh-CrBUX_4WnPCO1jj5v6jMuQjKe"
-  },
-  {
-   "name": "Invest Like the Best",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpQBb0fToph3jrDulwz1iUQ",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCpQBb0fToph3jrDulwz1iUQ"
-  },
-  {
-   "name": "The Real Eisman Playbook",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQ2FFVe7m8yIgzXMZtlSjg",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCzQ2FFVe7m8yIgzXMZtlSjg"
   }
  ],
  "sources": [
