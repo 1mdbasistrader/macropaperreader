@@ -1,14 +1,9 @@
 {
- "updated_at": "2026-12-30T01:26:53.518080+00:00",
- "sources_ok": 40,
+ "updated_at": "2026-12-30T04:15:13.537226+00:00",
+ "sources_ok": 41,
  "sources_total": 43,
- "new_items": 221,
+ "new_items": 216,
  "failures": [
-  {
-   "name": "BoJ what's new",
-   "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
-   "error": "ValueError: could not parse feed (SAXParseException)"
-  },
   {
    "name": "DMO announcements",
    "url": "https://www.dmo.gov.uk/",
