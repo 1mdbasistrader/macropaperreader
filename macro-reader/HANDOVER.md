@@ -2,7 +2,7 @@
 
 Read this first if you are picking up this project in a new chat or session.
 It records how the project is built, what has changed, what is broken, and what is planned.
-Last updated: 29 December 2026.
+Last updated: 31 December 2026.
 
 ---
 
@@ -100,6 +100,7 @@ one tick box per bank. Everything else has no group and shows as its own tick bo
 | 26 Dec 2026 | Added a **Videos** category with 7 YouTube feeds (Odd Lots playlist plus 6 channels). `sources.yaml` only; no code changes needed, since tabs come from categories. Checked that feedparser reads YouTube's Atom format (title, link, date, description). |
 | 29 Dec 2026 | Added 3 Videos feeds: In Good Company (NBIM playlist), Invest Like the Best (@ILTB_Podcast), The Real Eisman Playbook (@RealEismanPlaybook). Channel IDs taken from Social Blade, not checked on YouTube. `sources.yaml` only. |
 | 29 Dec 2026 | A re-run of an old scheduled run failed at "Save collected items" (`! [rejected] main -> main (fetch first)`): it pushed from an out-of-date commit after new files had been uploaded. Fix: `git pull --rebase origin main` before `git push` in the root workflow, which is `.github/workflows/main.yml` (earlier notes called it update.yml). Use **Run workflow**, not **Re-run**, for a fresh run. |
+| 31 Dec 2026 | A normal scheduled run also hit `fetch first`, so the push race isn't only from re-runs. Likely causes: two workflow files both running on the schedule, or an upload landing mid-run. "Save collected items" now does `git pull --rebase` (aborts cleanly on conflict) and treats a failed push as a warning, not a failure, so the site still deploys and the next run catches up. Check that `.github/workflows/` holds only one workflow. |
 
 ## 6. Known issues
 
