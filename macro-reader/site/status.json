@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T01:24:04.293324+00:00",
- "sources_ok": 26,
+ "updated_at": "2027-01-02T04:05:29.298503+00:00",
+ "sources_ok": 23,
  "sources_total": 43,
  "new_items": 175,
  "failures": [
@@ -88,6 +88,21 @@
    "name": "Doomberg",
    "url": "https://doomberg.substack.com/feed",
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://doomberg.substack.com/feed"
+  },
+  {
+   "name": "Odd Lots",
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLe4PRejZgr0OJbRzA6nWybYiThLJd_ouz",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?playlist_id=PLe4PRejZgr0OJbRzA6nWybYiThLJd_ouz"
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXl4i9dYBrFOabk0xGmbkRA",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXl4i9dYBrFOabk0xGmbkRA"
+  },
+  {
+   "name": "The Rest Is Politics",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsufaClk5if2RGqABb-09Uw",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsufaClk5if2RGqABb-09Uw"
   }
  ],
  "sources": [
